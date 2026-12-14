@@ -210,7 +210,7 @@ sources:
     title: UK Cross-Government Metadata Exchange Model
     publisher: Central Digital and Data Office
     date: '2023-11-08'
-    url: https://co-cddo.github.io/ukgov-metadata-exchange-model/
+    url: https://gds-dtx.github.io/ukgov-metadata-exchange-model/
     role: The endorsed model this profile evolves (release v0.1.0, last changed July 2024).
     prov: V
   - id: rma2026
