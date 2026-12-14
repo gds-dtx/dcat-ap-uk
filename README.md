@@ -4,7 +4,7 @@
 
 > **Proposed, not endorsed.** DCAT-AP-UK 1.3.0-rc.1 is a proposal for review by the Metadata Implementation Working Group. It has not
 > been endorsed by the Data Standards Authority, and it is not an official GOV.UK service or policy. The endorsed model remains the
-> [UK Cross-Government Metadata Exchange Model](https://co-cddo.github.io/ukgov-metadata-exchange-model/) (xGov MEM) until a decision is made.
+> [UK Cross-Government Metadata Exchange Model](https://gds-dtx.github.io/ukgov-metadata-exchange-model/) (xGov MEM) until a decision is made.
 
 One way to describe UK public sector datasets and data services, so they can be found, judged and shared across every catalogue.
 Built on the W3C [DCAT 3](https://www.w3.org/TR/vocab-dcat-3/) Recommendation, aligned with [DCAT-AP 3.0.1](https://semiceu.github.io/DCAT-AP/releases/3.0.1/),
