@@ -1,6 +1,6 @@
 {
 "source": "https://www.gov.uk/api/organisations",
-"read": "2026-12-14",
+"read": "2026-12-21",
 "via": "GOV.UK organisations API, read directly",
 "prov": "V",
 "count": 1274,
@@ -1602,7 +1602,7 @@
 "title": "Commission for Countering Extremism",
 "abbr": null,
 "type": "Other",
-"status": "live",
+"status": "closed",
 "uri": "https://www.gov.uk/government/organisations/commission-for-countering-extremism"
 },
 {
@@ -3186,7 +3186,7 @@
 "title": "Euston Delivery Company",
 "abbr": "EDC",
 "type": "Executive non-departmental public body",
-"status": "joining",
+"status": "exempt",
 "uri": "https://www.gov.uk/government/organisations/euston-delivery-company"
 },
 {
@@ -6946,7 +6946,7 @@
 "title": "Office for the Prime Minister and Cabinet",
 "abbr": "OPMC",
 "type": "Sub organisation",
-"status": "joining",
+"status": "live",
 "uri": "https://www.gov.uk/government/organisations/office-for-the-prime-minister-and-cabinet"
 },
 {
@@ -7665,8 +7665,8 @@
 "slug": "policy-lab",
 "title": "Policy Lab",
 "abbr": null,
-"type": "Other",
-"status": "joining",
+"type": "Civil service",
+"status": "live",
 "uri": "https://www.gov.uk/government/organisations/policy-lab"
 },
 {
