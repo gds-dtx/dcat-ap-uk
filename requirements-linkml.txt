@@ -442,13 +442,13 @@ lazy-object-proxy==1.13.0 \
     --hash=sha256:f21b4711e6744d46a4672497ca2db390cbdb03241d9b1654bbf38dbbc4db2a5e \
     --hash=sha256:faa395d97edfafd3cd0cbd8855473c4673c7e3080fccf31f97a9bcfa7218d7ec
     # via openapi-spec-validator
-linkml==1.12.1 \
-    --hash=sha256:56f3e5a763eb692d999fe4bb9a5ae01e3d2d23746fafb8df7812144c5391ce26 \
-    --hash=sha256:dfaf32cba7f8e5e2fb8d3b5177087fae55c6475e387de2ca93f1449a723f3d12
+linkml==1.12.2 \
+    --hash=sha256:1429de335d574aef9a7f5f2cdffb6e5f327ee3959e59d74c4f5ff1d6255c985d \
+    --hash=sha256:965383cb40b21f0736d42312b8dc0e868865303bf2426d3aae02e9e1b18f37e8
     # via -r requirements-linkml.in
-linkml-runtime==1.12.1 \
-    --hash=sha256:6d3af40d94a795cc1026d7710880a3bac09b108e8f04da2b31c949b40f472e37 \
-    --hash=sha256:6e46e94712ac6ab97baab9a0a1689c72e0035d8e3546c57abbf809760226ff9b
+linkml-runtime==1.12.2 \
+    --hash=sha256:2f9ed1a43d88f3fbfd234c145c8f8d665354cbf766c532afa3e0ff037208093a \
+    --hash=sha256:40f01406e838a4772e84e0efd4b9ae60f2e6a414703bde1d5a0b3fa7c4a9d67a
     # via linkml
 markupsafe==3.0.4 \
     --hash=sha256:007e1ffd9bf65bb6ee96df7b258fc632a4868dd5566037986c64781f35a36e98 \
